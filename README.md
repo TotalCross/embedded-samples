@@ -36,7 +36,8 @@ These are our samples:
 | Printer | Example of a graphical printer user interface | [printer-application](https://github.com/TotalCross/knowcode-samples/tree/main/printer-application) |     
 | Expanding Raspberry Pi ports | Expanding the Raspberry Pi ports using an Arduino | [rpi-expansion-ports-sample](https://github.com/TotalCross/knowcode-samples/tree/main/rpi-expansion-ports-sample) |     
 | Toradex Launcher | Responsive sample to run on Toradex launcher | [toradex-launcher-sample](https://github.com/TotalCross/knowcode-samples/tree/main/toradex-launcher-sample) | 
-| Home Appliance | Sample of Home Automation | [home-applianceXML](https://github.com/TotalCross/knowcode-samples/tree/main/home-appliance) |     
+| Home Appliance | Sample of Home Automation | [home-applianceXML](https://github.com/TotalCross/knowcode-samples/tree/main/home-appliance) | 
+| Medical Device | Sample of Oxygen and Pulse Monitor  | [medical-device](https://github.com/TotalCross/knowcode-samples/tree/main/medical-device) | 
 
 They are available for download here:
 
