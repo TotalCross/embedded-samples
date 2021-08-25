@@ -15,6 +15,7 @@
         <totalcross.activation_key>${env.TOTALCROSS_ACTIVATION_KEY}</totalcross.activation_key>
     </properties>
 
+
     <dependencies>
         <dependency>
             <groupId>com.totalcross</groupId>
